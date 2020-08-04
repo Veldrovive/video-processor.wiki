@@ -1,0 +1,1 @@
+pandoc -o manual.docx -f markdown -t docx *.md
